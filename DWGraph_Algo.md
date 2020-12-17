@@ -6,13 +6,11 @@ Each object that created in this class has private field:
 
 ## Fanctions:
 
-* init()
+* #### init() -  
 initialize the graph_algorithms object a specific graph to work on
 
 * getGraph()
 Return the underlying graph of which this class works.
-
-/** Making a deep copying for the graph, by copy constructor that coping all the nodes first, and than creating the fitting edges, and fitting goe_location objects. */
 
 * copy()
 Making a deep copying for the graph, by copy constructor that coping all the nodes first, and than creating the fitting edges, and fitting goe_location objects. 
