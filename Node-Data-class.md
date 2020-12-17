@@ -19,13 +19,13 @@ Allows changing this node's location.
 Returns the weight associated with this node.
 * #### setWeight() -
 Allows changing this node's weight.
-* #### getInfo() -
+* #### getInfo() -     
 Returns the remark (meta data) associated with this node
-* #### setInfo() -
+* #### setInfo() -    
 Allows changing the remark (meta data) associated with this node.
-* getTag() -
+* getTag() -      
 Temporal data (aka color: e,g, white, gray, black) which can be used by algorithms
-* setTag() -
+* setTag() -      
 Allows setting the "tag" value for temporal marking an node - common practice for marking by algorithms.
 
 
