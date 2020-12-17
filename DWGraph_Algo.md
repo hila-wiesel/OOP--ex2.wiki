@@ -41,5 +41,6 @@ This function load the details from the given file and create a new graph in acc
 * #### Dijkstra -   
 this private function use in this class for help an other algorithms get the shortest path between two nodes, the shortest path length and decide whether the graph is connect or not by moving from the src node to its neighbors and set their tag (that save distance from src) in accordance to the weight between them, and then moving to each of their neighbors and set their tag accordance to the weight between them plus their "parents" tag cetera. at the same time Dijkstra saves the parent (previously node) for each node, for using in in other function.
 
-* #### restartDis -  restart the info - necessary before using the Dijkstra algorithm (that change info) 
+* #### restartDis -   
+restart the info - necessary before using the Dijkstra algorithm (that change info) 
 
