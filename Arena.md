@@ -12,6 +12,7 @@ This class represents a multi Agents Arena which move on a graph - grabs Pokemon
 * MIN
 * MAX
 
+
 # Fanctions:
 * #### getGame -
     Return the game of this arena
@@ -27,6 +28,7 @@ This class represents a multi Agents Arena which move on a graph - grabs Pokemon
     Ruturn the graph.
 * #### setGraph -
     Allows changing the graph of this arena.
+
 
 ###  Functions for reading json string and load objects:
 * #### load_agents-
