@@ -10,7 +10,7 @@ Each object that created in this class has private fields:
 
 ### fuctions:
 * #### getKey() -
-Returns the key (id) associated with this node.
+   Returns the key (id) associated with this node.
 * #### getLocation() -
 Returns the location of this node, if none return null.
 * #### setLcation() -
