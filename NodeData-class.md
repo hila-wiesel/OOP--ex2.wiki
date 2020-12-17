@@ -1,6 +1,4 @@
 
-# **NodeData**
-
  This class implement the interface node_data.
 
 ## Fields:
