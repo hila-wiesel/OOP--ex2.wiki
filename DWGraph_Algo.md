@@ -9,7 +9,7 @@ Each object that created in this class has private field:
 ### Main fanctions:
 
 * #### init() -  
-initialize the graph_algorithms object a specific graph to work on
+   initialize the graph_algorithms object a specific graph to work on
 
 * #### getGraph() -  
    Return the underlying graph of which this class works.
