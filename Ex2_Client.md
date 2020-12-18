@@ -1,6 +1,6 @@
 This class represent a client in Ex2 pokemon game
 
-## Feils:
+## Fiels:
 * _win - frame
 * _ar - arena
 * gameDetails
