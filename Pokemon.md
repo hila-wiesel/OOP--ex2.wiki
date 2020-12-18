@@ -1,6 +1,6 @@
 This class represent a pokemon in a pokemon game.
 
-## Feils:
+## Fiels:
 * _edge
 * _type
 * _pos
