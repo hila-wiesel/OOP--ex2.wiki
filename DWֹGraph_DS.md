@@ -1,7 +1,7 @@
 
 This class implement the interface of directed weighted graph.
 
-## Feilds:
+## Fields:
 Each object that created in this class has private fields:
 * nodes 
 * edgesOut
