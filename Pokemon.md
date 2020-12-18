@@ -25,20 +25,19 @@ This class represent a pokemon in a pokemon game.
 * #### setEdge -
     Allow to change the edge for this pokemon, use by algorithms, in the accurate time (after reading from the server this detail).
 * #### getDest_id - 
+    Return the id of dest node of this pokemon.
+* #### setDest_id - 
+    Allow to change the dest id for the pokemon, use by algorithms, in the accurate time (after reading from the server this detail).
+* #### getSrc_id -
+    Return the id of src node of this pokemon.
+* #### setSrc_id -
+    Allow to change the src id for the pokemon, use by algorithms, in the accurate time (after reading from the server this detail).
+* #### getDistance_fromSrc -
+    Return the distance of the pokemon from src node.
+* #### setDistance_fromSrc -
+    Allow to change this distance, use by algorithms, in the accurate time (after reading from the server this detail).
+* #### findEdge -
+     Find which edge this pokemon stand on. by using function "isOnEdge" for all the edges of this graph.
+* #### isOnEdge -
+    Return true or false whether this pokemon stand in this edge.
     
-* #### 
-    
-* #### 
-    
-* #### 
-    
-* #### 
-    
-* #### 
-    
-* #### 
-    
-* #### 
-    
-    
-
