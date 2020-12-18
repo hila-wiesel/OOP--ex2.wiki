@@ -1,6 +1,6 @@
 This class implement the interface of graph algorithms.
 
-## Feilds:
+## Fields:
 Each object that created in this class has private field:
 * graph - that the object can do changes on it.
 
