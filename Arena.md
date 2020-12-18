@@ -1,6 +1,6 @@
 This class represents a multi Agents Arena which move on a graph - grabs Pokemons and avoid the Zombies.
 
-# Feild:
+# Field:
 ### Each object has private feilds:
 * _graph
 * _agents
