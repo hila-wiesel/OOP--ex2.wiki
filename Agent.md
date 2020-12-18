@@ -1,6 +1,6 @@
 This class represent a agent in a pokemon game, that is goal is to eat the pokemon that exist in the game.
 
-## Feils:
+## Fiels:
 * id
 * value - increasing when he eats pokemon, in accordance on the pokemon's value
 * pos - location
