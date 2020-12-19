@@ -17,8 +17,9 @@ Use the sidebar on the right!
 Have a nice time :)
 
 
-Final grades in 0-23 levels of Pokemon Game:
-<img src= "images/grades.jpg" width=750 hight=100>
+## Final grades in 0-23 levels of Pokemon Game:
+
+![grades](https://github.com/hila-wiesel/OOP--ex2/blob/main/images/grades.png)
 
 
 
