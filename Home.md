@@ -3,13 +3,13 @@ Welcome to the OOP--ex2 wiki!
 Here you will find details for all the important classes of the project.
 Use the sidebur on the right!
 
-for game classes:
+**1.** for game classes:
 * Arena
 * Agent
 * Pokemon
 * EX2_Client
 
-for graph:
+**2.** for graph:
 * NodeData
 * DWGraph_DS
 * DWGraph_Algo
