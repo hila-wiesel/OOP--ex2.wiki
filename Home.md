@@ -1,7 +1,7 @@
 Welcome to the OOP--ex2 wiki!
 
 Here you will find details for all the important classes of the project.
-Use the sidebur on the right!
+Use the sidebar on the right!
 
 **1.** for game classes:
 * Arena
@@ -15,4 +15,10 @@ Use the sidebur on the right!
 * DWGraph_Algo
 
 Have a nice time :)
+
+
+Final grades in 0-23 levels of Pokemon Game:
+<img src= "images/grades.jpg" width=750 hight=100>
+
+
 
